@@ -1,4 +1,4 @@
-# Hi, I'm Badal Gupta
+# Hi, I'm Badal
 
 Neuroscience + Computer Science student at **Lake Forest College**.
 
