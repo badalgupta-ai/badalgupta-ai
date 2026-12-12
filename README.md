@@ -6,19 +6,20 @@ I build models that read brain data: what a recording says about how we listen, 
 
 ### Featured project
 
-**[narratives-encoding](https://github.com/badalgupta-ai/narratives-encoding)**: predicting fMRI responses to spoken stories from GPT-2 and wav2vec features (Narratives dataset, 59 scans, 4 stories).
+**[attention-narrative-encoding](https://github.com/badalgupta-ai/attention-narrative-encoding)**: an independent reproduction of Gao, Leong & Rosenberg (2026), testing whether a listener's sustained attention changes how their brain encodes a story (Le Petit Prince fMRI, 49 listeners, GPT-2 features).
 
-- Predicts held-out brain activity in 299 of 400 cortical parcels (permutation test, FDR q < .05), up to r = 0.48 in language cortex
-- Layer sweep shows middle-to-late GPT-2 layers (8 to 9) predict the brain best
-- Speech features beat language features in auditory cortex; variance partitioning separates the two
-- Noise ceiling, held-out subjects, nested cross-validation, timing checks, 14 tests
+- Reproduces the main result: higher-attention listeners show stronger GPT-2 encoding in 34 of 122 regions (FDR), led by salience, dorsal attention and control networks
+- Finds most of the effect is brain-wide rather than network-specific, and that the paper's mixed-model test gives 22% false positives instead of 5%
+- New result: attention predicts story comprehension (ρ = .45), even after accounting for brain-wide encoding
+- 1,000-draw phase-randomized nulls, shuffled-attention controls, multi-delay robustness check, 10 tests
 
-<a href="https://github.com/badalgupta-ai/narratives-encoding"><img src="https://raw.githubusercontent.com/badalgupta-ai/narratives-encoding/main/docs/results/brain_r.png" width="420" alt="Held-out prediction accuracy on the cortex"></a>
+<a href="https://github.com/badalgupta-ai/attention-narrative-encoding"><img src="https://raw.githubusercontent.com/badalgupta-ai/attention-narrative-encoding/main/figures/fig1_maps.png" width="640" alt="Where GPT-2 predicts the brain, and where attention tracks it"></a>
 
 ### More projects
 
 | Project | What it does |
 |---|---|
+| [**narratives-encoding**](https://github.com/badalgupta-ai/narratives-encoding) | Predicts fMRI responses to spoken stories from GPT-2 and wav2vec features (Narratives, 59 scans). Significant in 299 of 400 cortical parcels, up to r = 0.48, with a layer sweep, noise ceiling and variance partitioning. |
 | [**eeg-seizure-detection**](https://github.com/badalgupta-ai/eeg-seizure-detection) | ML on 11,500 EEG segments. Random forest detects seizures with 97.9% accuracy (ROC AUC 0.996), with an honest look at data leakage. |
 | [**neurofuse**](https://github.com/badalgupta-ai/neurofuse) | State-space model fusing calcium imaging and electrophysiology into one shared latent brain state. Laplace-EM with a Kalman smoother, tested on a ground-truth simulator. |
 
