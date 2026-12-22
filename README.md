@@ -21,13 +21,15 @@ I build models that read brain data: what a recording says about how we listen, 
 |---|---|
 | [**narratives-encoding**](https://github.com/badalgupta-ai/narratives-encoding) | Predicts fMRI responses to spoken stories from GPT-2 and wav2vec features (Narratives, 59 scans). Significant in 299 of 400 cortical parcels, up to r = 0.48, with a layer sweep, noise ceiling and variance partitioning. |
 | [**eeg-seizure-detection**](https://github.com/badalgupta-ai/eeg-seizure-detection) | ML on 11,500 EEG segments. Random forest detects seizures with 97.9% accuracy (ROC AUC 0.996), with an honest look at data leakage. |
+| [**mice-protein-expression**](https://github.com/badalgupta-ai/mice-protein-expression) | Predicts which of 8 groups a mouse belongs to from brain protein levels. A random split gives 99.5%, but only because readings from the same mouse land in both train and test. On new mice it gets 69% (chance is 12.5%). With Sarah Sitoula. |
+| [**bbb-permeability**](https://github.com/badalgupta-ai/bbb-permeability) | Predicts whether a drug reaches the brain, and shows how duplicate molecules and random splits inflate the score. ROC AUC drops from 0.960 to 0.879 on an honest scaffold split. |
 | [**neurofuse**](https://github.com/badalgupta-ai/neurofuse) | State-space model fusing calcium imaging and electrophysiology into one shared latent brain state. Laplace-EM with a Kalman smoother, tested on a ground-truth simulator. |
 
 ### Interests
 Computational neuroscience · naturalistic neuroimaging · neural data analysis · machine learning for brain health
 
 ### Tools
-**Languages:** Python, R, SQL, HTML/JavaScript
+**Languages:** Python, R, HTML/JavaScript, SQL (learning)
 
 **Neuro and ML:** NumPy, SciPy, pandas, scikit-learn, PyTorch, Hugging Face Transformers, nilearn, nibabel, MNE-Python
 
