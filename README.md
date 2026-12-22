@@ -6,12 +6,12 @@ I build models that read brain data: what a recording says about how we listen, 
 
 ### Featured project
 
-**[attention-narrative-encoding](https://github.com/badalgupta-ai/attention-narrative-encoding)**: an independent reproduction of Gao, Leong & Rosenberg (2026), testing whether a listener's sustained attention changes how their brain encodes a story (Le Petit Prince fMRI, 49 listeners, GPT-2 features).
+**[attention-narrative-encoding](https://github.com/badalgupta-ai/attention-narrative-encoding)**: an independent reproduction of Gao, Leong & Rosenberg (2026), testing whether a listener's sustained attention changes how their brain encodes a story, and extending it to three languages (Le Petit Prince fMRI, 112 listeners, GPT-2 features).
 
-- Reproduces the main result: higher-attention listeners show stronger GPT-2 encoding in 34 of 122 regions (FDR), led by salience, dorsal attention and control networks
-- Finds most of the effect is brain-wide rather than network-specific, and that the paper's mixed-model test gives 22% false positives instead of 5%
-- New result: attention predicts story comprehension (ρ = .45), even after accounting for brain-wide encoding
-- 1,000-draw phase-randomized nulls, shuffled-attention controls, multi-delay robustness check, 10 tests
+- Reproduces the main result in the original 49 English listeners: better sustained attention goes with stronger GPT-2 encoding (ρ = .50), led by the insula and salience network, and head motion doesn't explain it
+- New result: the effect does not appear in 63 Chinese and French listeners (ρ = .00), in a test written down before analysing their data
+- Finds that the paper's network-level test gives about 31% false positives instead of 5%, and that its shift toward high-level meaning does not hold up
+- Head motion measured from the raw scans, random-network and untrained-GPT-2 controls, 192 analysis variants, 30 tests
 
 <a href="https://github.com/badalgupta-ai/attention-narrative-encoding"><img src="https://raw.githubusercontent.com/badalgupta-ai/attention-narrative-encoding/main/figures/fig1_maps.png" width="640" alt="Where GPT-2 predicts the brain, and where attention tracks it"></a>
 
